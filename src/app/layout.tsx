@@ -9,19 +9,36 @@ const inter = Inter({ subsets: ["latin"], variable: '--font-body', display: 'swa
 const playfair = Playfair_Display({ subsets: ["latin"], variable: '--font-heading', display: 'swap' });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://ratnakanchan.com'),
+  metadataBase: new URL('https://www.ratnakanchan.com'),
   manifest: "/manifest.json",
-  title: "Ratnakanchan Creations | Luxury Jewelry Photo Retouching & CAD Design",
+  title: "Ratnakanchan Creations | Jewelry Photo Retouching & CAD",
   description: "Global B2B High-end Jewelry Photo Retouching, CAD Designing, and 360° Animation Services based in Mumbai, India. Established in 2007.",
   keywords: "Jewelry Retouching, CAD Designing, 360 Animation, E-commerce Jewelry, High-end Retouching, Ratnakanchan Creations",
+  alternates: {
+    canonical: "./",
+  },
   openGraph: {
-    title: "Ratnakanchan Creations | Luxury Jewelry Photo Retouching",
+    title: "Ratnakanchan Creations | Jewelry Photo Retouching & CAD",
     description: "Expert jewelry photo editing, CAD modeling, and 360 rendering for global brands.",
-    url: "https://ratnakanchan.com",
+    url: "https://www.ratnakanchan.com",
     siteName: "Ratnakanchan Creations",
     locale: "en_US",
     type: "website",
-  }
+    images: [
+      {
+        url: "/images/ai-page/hand-view.jpeg",
+        width: 1600,
+        height: 900,
+        alt: "Ratnakanchan Creations - Luxury Jewelry Retouching & CAD",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ratnakanchan Creations | Jewelry Photo Retouching & CAD",
+    description: "Expert jewelry photo editing, CAD modeling, and 360 rendering for global brands.",
+    images: ["/images/ai-page/hand-view.jpeg"],
+  },
 };
 
 

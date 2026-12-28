@@ -9,7 +9,7 @@ export default function Footer() {
         
         {/* Column 1: WHY RATNAKANCHAN.COM */}
         <div className="pr-0 md:pr-8">
-          <h4 className="text-[15px] font-bold uppercase mb-6 text-[#1A202C] tracking-wide">WHY RATNAKANCHAN.COM</h4>
+          <h3 className="text-[15px] font-bold uppercase mb-6 text-[#1A202C] tracking-wide">WHY RATNAKANCHAN.COM</h3>
           <Link href="/" className="inline-block mb-6">
             <img src="/images/logo.png" alt="Ratnakanchan Creations Logo" className="h-16 w-auto object-contain" />
           </Link>
@@ -20,7 +20,7 @@ export default function Footer() {
 
         {/* Column 2: NAVIGATION & CONTACT DETAILS */}
         <div>
-          <h4 className="text-[15px] font-bold uppercase mb-6 text-[#1A202C] tracking-wide">NAVIGATION</h4>
+          <h3 className="text-[15px] font-bold uppercase mb-6 text-[#1A202C] tracking-wide">NAVIGATION</h3>
           <div className="text-[13px] text-[#2F80ED] uppercase tracking-wide leading-relaxed mb-10 flex flex-col items-start gap-y-2 font-medium">
             <Link href="/" className="hover:text-[#1A202C]">HOME</Link>
             <Link href="/about" className="hover:text-[#1A202C]">ABOUT</Link>
@@ -31,7 +31,7 @@ export default function Footer() {
             <Link href="/contact" className="hover:text-[#1A202C]">CONTACT</Link>
           </div>
 
-          <h4 className="text-[15px] font-bold uppercase mb-6 text-[#1A202C] tracking-wide">CONTACT DETAILS</h4>
+          <h3 className="text-[15px] font-bold uppercase mb-6 text-[#1A202C] tracking-wide">CONTACT DETAILS</h3>
           <ul className="space-y-4 text-[14px] text-[#4A5568] font-normal leading-relaxed">
             <li>
               <span className="underline decoration-1 underline-offset-4">ADDRESS :</span><br/>
@@ -52,7 +52,7 @@ export default function Footer() {
 
         {/* Column 3: Payment Options & Get quote */}
         <div className="pl-0 md:pl-8">
-          <h4 className="text-[18px] font-semibold mb-6 text-[#1A202C] tracking-wide">Payment Options</h4>
+          <h3 className="text-[18px] font-semibold mb-6 text-[#1A202C] tracking-wide">Payment Options</h3>
           
           {/* Payment Options Image */}
           <div className="w-full max-w-[280px]">
