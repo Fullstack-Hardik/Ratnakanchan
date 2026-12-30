@@ -1,5 +1,6 @@
 'use client';
 import React, { useState, useEffect } from 'react';
+import Image from 'next/image';
 import { motion, useInView, useSpring, useTransform } from 'framer-motion';
 import Hero3DBackground from '@/components/Hero3DBackground';
 import BeforeAfterSlider from '@/components/BeforeAfterSlider';
@@ -174,14 +175,16 @@ export default function Home() {
                     playsInline
                     className="w-full h-full object-cover"
                     suppressHydrationWarning 
-                    preload="auto"
+                    preload="metadata"
                   />
                 ) : (
-                  <img 
-                    src={media.src} 
+                  <Image
+                    src={media.src}
                     alt={media.alt}
-                    loading="eager"
-                    className="w-full h-full object-cover"
+                    fill
+                    priority={idx === 0}
+                    sizes="(max-width: 768px) 100vw, 560px"
+                    className="object-cover"
                   />
                 )}
               </div>
@@ -245,7 +248,15 @@ export default function Home() {
 
         <div className="flex flex-col md:flex-row items-center gap-12 md:gap-20">
           <div className="w-full md:w-1/2">
-            <img src="/images/services/model-necklace-service.jpg" alt="Model Photo Retouching" loading="lazy" className="w-full h-auto rounded-md shadow-lg" />
+            <Image
+              src="/images/services/model-necklace-service.jpg"
+              alt="Model Photo Retouching"
+              width={1200}
+              height={1200}
+              priority
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="w-full h-auto rounded-md shadow-lg"
+            />
           </div>
           <div className="w-full md:w-1/2 flex flex-col justify-center">
             <h3 className="text-2xl md:text-3xl font-serif text-black mb-6">Model Photo Retouching Services</h3>
@@ -300,7 +311,13 @@ export default function Home() {
                     preload="auto" 
                   />
                 ) : (
-                  <img src={srv.img} alt={srv.name} loading="lazy" className={`w-full h-full ${[2, 4, 5, 6].includes(srv.id) ? 'object-contain' : 'object-cover'} transform scale-[1.02] group-hover:scale-105 transition-transform duration-[1.5s] ease-out`} />
+                  <Image
+                    src={srv.img!}
+                    alt={srv.name}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    className={`${[2, 4, 5, 6].includes(srv.id) ? 'object-contain' : 'object-cover'} transform scale-[1.02] group-hover:scale-105 transition-transform duration-[1.5s] ease-out`}
+                  />
                 )}
               </div>
               <div className="flex-1 flex flex-col">
